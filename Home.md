@@ -1,5 +1,8 @@
 # 🧠 Code Crammer  
 
+<img width="1047" height="710" alt="screenshot" src="https://github.com/user-attachments/assets/cf97aa7d-07fa-448c-bd56-770d2f853819" />
+
+
 *Stop hitting the token limit.*
 
 **Code Crammer** is a developer utility that takes your entire Visual Studio solution (`.sln`) and compresses it into a single, optimized text file — ready for any LLM.
