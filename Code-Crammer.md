@@ -3,12 +3,12 @@
 🚀 Getting Started
 1. Download the latest build from the [[Releases](https://github.com/Gragsy/releases)](../../releases) tab
 2. Unzip and run `Code Crammer.exe`
-3. No install needed — it’s fully portable
+3. No install needed, it’s fully portable
 
 🧠 Features
 - 🔖 Save and organize code snippets by profile
 - 🧩 Addons system for future extensibility
-- 💾 Offline-first — no cloud, no nonsense
+- 💾 Offline-first, no cloud, no nonsense
 - 🎨 Custom icons and clean UI
 
 🐞 Known Issues
